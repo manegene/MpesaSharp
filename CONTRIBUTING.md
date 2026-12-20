@@ -1,6 +1,6 @@
 # Contributing
 
-You need the .NET 10 SDK.
+You need the .NET 10 SDK or later.
 
 ```bash
 dotnet build
