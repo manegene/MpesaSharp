@@ -13,7 +13,7 @@
 
   <!-- Shared NuGet metadata. Each src project switches IsPackable on. -->
   <PropertyGroup>
-    <Version>0.1.0</Version>
+    <Version>0.1.0-preview.1</Version>
     <Authors>Robert Manegene</Authors>
     <Copyright>Copyright (c) 2026 Robert Manegene</Copyright>
     <PackageLicenseExpression>MIT</PackageLicenseExpression>
