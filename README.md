@@ -1,5 +1,7 @@
 # MpesaSharp
 
+[![Sponsor](https://img.shields.io/github/sponsors/manegene?label=Sponsor&logo=GitHub)](https://github.com/sponsors/manegene)
+
 M-Pesa for .NET. One typed, tested client for Safaricom's Daraja APIs, plus a one-line way to receive payment callbacks in ASP.NET Core.
 
 ```csharp
@@ -139,6 +141,10 @@ A complete app is in [samples/Shop](samples/Shop).
 ## Contributing
 
 Bug reports and pull requests are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md).
+
+## Support the project
+
+MpesaSharp is free and maintained in my spare time. If it saves you work, you can [sponsor it on GitHub](https://github.com/sponsors/manegene). Sponsorships pay for the time spent keeping up with Safaricom's changes.
 
 ## Licence and thanks
 

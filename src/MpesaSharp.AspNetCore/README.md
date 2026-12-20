@@ -27,3 +27,5 @@ public class PaymentCallbacks : MpesaCallbackHandler
 - Every kind of callback arrives as a typed object. Callbacks you do not handle are logged.
 
 The full guide is in the project's repository. Needs .NET 10 or later. A community project, not made or endorsed by Safaricom.
+
+If MpesaSharp saves you work, you can support it at https://github.com/sponsors/manegene.
