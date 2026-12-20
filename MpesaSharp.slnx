@@ -1,0 +1,12 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/MpesaSharp/MpesaSharp.csproj" />
+    <Project Path="src/MpesaSharp.AspNetCore/MpesaSharp.AspNetCore.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/MpesaSharp.Tests/MpesaSharp.Tests.csproj" />
+  </Folder>
+  <Folder Name="/samples/">
+    <Project Path="samples/Shop/Shop.csproj" />
+  </Folder>
+</Solution>

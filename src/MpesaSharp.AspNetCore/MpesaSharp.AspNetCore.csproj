@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <IsPackable>true</IsPackable>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+    <Description>Receives M-Pesa (Safaricom Daraja) callbacks in ASP.NET Core. Maps every callback endpoint with one line, checks that callbacks are genuine and hands you typed results. Companion to MpesaSharp.</Description>
+    <PackageTags>mpesa;m-pesa;daraja;safaricom;callbacks;webhooks;aspnetcore;payments;kenya</PackageTags>
+  </PropertyGroup>
+  <ItemGroup>
+    <FrameworkReference Include="Microsoft.AspNetCore.App" />
+    <ProjectReference Include="../MpesaSharp/MpesaSharp.csproj" />
+    <None Include="README.md" Pack="true" PackagePath="/" />
+  </ItemGroup>
+</Project>

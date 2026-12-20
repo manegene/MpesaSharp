@@ -1,0 +1,12 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- A plain console program, so it needs no test packages. Run it with "dotnet run" in this folder. -->
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+  </PropertyGroup>
+  <ItemGroup>
+    <FrameworkReference Include="Microsoft.AspNetCore.App" />
+    <ProjectReference Include="../../src/MpesaSharp.AspNetCore/MpesaSharp.AspNetCore.csproj" />
+    <ProjectReference Include="..\..\samples\Shop\Shop.csproj" />
+    <ProjectReference Include="..\..\src\MpesaSharp\MpesaSharp.csproj" />
+  </ItemGroup>
+</Project>

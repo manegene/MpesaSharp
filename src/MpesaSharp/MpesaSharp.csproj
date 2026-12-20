@@ -1,0 +1,20 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <IsPackable>true</IsPackable>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+    <IsAotCompatible>true</IsAotCompatible>
+    <Description>M-Pesa for .NET. A typed client for Safaricom's Daraja APIs: STK Push, C2B, B2C, B2B, Pochi, reversals, balances, transaction status, dynamic QR, Ratiba standing orders, Bill Manager, tax remittance and more. Unofficial, open source.</Description>
+    <PackageTags>mpesa;m-pesa;daraja;safaricom;stk-push;lipa-na-mpesa;b2c;c2b;payments;kenya;mobile-money</PackageTags>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Extensions.Caching.Abstractions" />
+    <PackageReference Include="Microsoft.Extensions.Http" />
+    <PackageReference Include="Microsoft.Extensions.Logging.Abstractions" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Certificates/*.cer" LogicalName="MpesaSharp.%(Filename).cer" />
+    <None Include="README.md" Pack="true" PackagePath="/" />
+    <InternalsVisibleTo Include="MpesaSharp.AspNetCore" />
+    <InternalsVisibleTo Include="MpesaSharp.Tests" />
+  </ItemGroup>
+</Project>
